@@ -1,0 +1,19 @@
+body {
+    font-family: sans-serif; 
+    padding: 20px;
+}
+
+input {
+    padding: 5px;
+}
+
+button {
+    padding: 5px 10px;
+    background-color: rgb(199, 104, 104); 
+    cursor: pointer;
+}
+
+li {
+    margin-top: 5px;
+    font-size: 18px;
+}
